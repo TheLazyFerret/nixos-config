@@ -10,9 +10,18 @@
     ./suspend-fix.nix
   ];
 
-  # Bootloader and kernel
-  boot.loader.systemd-boot.enable = true;
-  boot.loader.efi.canTouchEfiVariables = true;
+  # Bootloader (grub).
+  boot.loader = {
+    grub = {
+      enable = true;
+      device = "nodev";
+      efiSupport = true;
+      useOSProber = true;
+    };
+    efi.canTouchEfiVariables = true;
+  };
+
+  # Kernel package.
   boot.kernelPackages = pkgs.linuxPackages_latest;
 
   # Network
