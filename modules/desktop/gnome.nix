@@ -26,9 +26,10 @@
 
   # Additional programs and extensions.
   environment.systemPackages = with pkgs; [
-    gnome-extension-manager
-    gnomeExtensions.appindicator
-    gnomeExtensions.caffeine
+    foliate # EPUB reader.
+    gnome-extension-manager # Extension manager.
+    gnomeExtensions.appindicator # Extension for hidden program icons.
+    gnomeExtensions.caffeine # Extension for not disable screen saver in fullscreen.
   ];
 
 }
