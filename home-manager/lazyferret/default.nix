@@ -1,5 +1,5 @@
-{ username, ... }: {
   # Standalone configuration modules.
+{ username, ... }: {
   imports = [
     ./shell.nix
     ./programs.nix
@@ -24,6 +24,9 @@
     settings.user = {
       name = "TheLazyFerret";
       email = "150300262+TheLazyFerret@users.noreply.github.com";
+    };
+    settings.init = {
+      defaultBranch = "main";
     };
   };
 
