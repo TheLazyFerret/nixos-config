@@ -55,10 +55,13 @@
 
     extensions = [
       "catppuccin"
+      "nord"
+      "tokyo-night"
       "git-firefly"
       "html"
       "neocmake"
       "nix"
+      "odin"
     ];
   };
 
