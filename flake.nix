@@ -3,14 +3,13 @@
 
   inputs = {
     nixpkgs.url = "https://channels.nixos.org/nixpkgs-26.11/nixexprs.tar.zst";
-    nixpkgs-unstable.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
     home-manager = {
       url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
 
-  outputs = inputs@{ nixpkgs, nixpkgs-unstable, home-manager, ... }:
+  outputs = inputs@{ nixpkgs, home-manager, ... }:
   let
     system = "x86_64-linux";
     username = "lazyferret";
@@ -44,9 +43,9 @@
       ];
     };
 
-    devShells.${system}.default = nixpkgs-unstable.legacyPackages.${system}.mkShell {
+    devShells.${system}.default = nixpkgs.legacyPackages.${system}.mkShell {
       name = "dotfiles";
-      packages = with nixpkgs-unstable.legacyPackages.${system}; [ nixd nil ];
+      packages = with nixpkgs.legacyPackages.${system}; [ nixd nil git micro ];
     };
   };
 }
