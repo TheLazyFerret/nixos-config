@@ -26,6 +26,8 @@
 
   # Additional programs and extensions.
   environment.systemPackages = with pkgs; [
+    newsflash # Libadwaita RSS reader.
+    foliate # Libadwaita EPUB reader.
     gnome-extension-manager # Extension manager.
     gnomeExtensions.appindicator # Extension for hidden program icons.
     gnomeExtensions.caffeine # Extension for not disable screen saver in fullscreen.

@@ -13,8 +13,6 @@
     telegram-desktop # Normal telegram
     htop # Terminal resource usage utility.
     bat # A pretty cat alternative.
-    newsflash # RSS reader.
-    foliate # EPUB reader.
   ];
 
   # Hide the ones that provided a *useless desktop entry.
