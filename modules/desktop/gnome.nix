@@ -26,6 +26,7 @@
 
   # Additional programs and extensions.
   environment.systemPackages = with pkgs; [
+    gnome-tweaks # Advance gnome options.
     newsflash # Libadwaita RSS reader.
     foliate # Libadwaita EPUB reader.
     gnome-extension-manager # Extension manager.
